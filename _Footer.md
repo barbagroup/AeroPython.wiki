@@ -1,0 +1,1 @@
+All content is shared under a Creative Commons Attribution CC-BY 4.0 license, and code is under MIT license (c) Lorena A. Barba.
