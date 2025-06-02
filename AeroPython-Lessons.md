@@ -61,3 +61,5 @@ Sources are not enough! Remember when we learned about lift? That was in [lesson
 
 
 - [Vortex-source panel method](http://nbviewer.ipython.org/urls/github.com/barbagroup/AeroPython/blob/master/lessons/11_Lesson11_vortexSourcePanelMethod.ipynb)
+
+The final course module, on the vortex-source panel method, has a lot of student work. You should complete the exercise in Lesson 11, which guides you through the derivation of the vortex-source panel method, step-by-step. Then, you should complete the coding assignment, extending the vortex-source panel method to compute a 2D multi-element airfoil.
