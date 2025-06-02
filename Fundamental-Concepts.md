@@ -110,6 +110,10 @@ But streamlines are mathematical ideas and you can't directly observe them exper
 ![Cylinder-Re_1 54](https://github.com/user-attachments/assets/d9702705-10c9-4699-bf11-bf77c45c06fc)
 (classic image from M. van Dyke's book – the [full book on PDF](http://courses.washington.edu/me431/handouts/Album-Fluid-Motion-Van-Dyke.pdf) is available online)
 
+## Visualizing vorticity in a potential vortex
+
+https://youtu.be/loCLkcYEWD4
+
 # Potential Flow
 
 ## Velocity potential
