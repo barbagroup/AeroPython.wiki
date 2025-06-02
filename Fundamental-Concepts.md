@@ -109,3 +109,27 @@ But streamlines are mathematical ideas and you can't directly observe them exper
 
 ![Cylinder-Re_1 54](https://github.com/user-attachments/assets/d9702705-10c9-4699-bf11-bf77c45c06fc)
 (classic image from M. van Dyke's book – the [full book on PDF](http://courses.washington.edu/me431/handouts/Album-Fluid-Motion-Van-Dyke.pdf) is available online)
+
+# Potential Flow
+
+## Velocity potential
+
+**Assumptions of potential flow**
+
+Potential-flow theory has been a powerful mathematical framework in aerodynamics. Its power derives from the fact that it produces a **linear equation** that can be solved to get the full velocity field. This is surprising, because the equation of motion for fluid flow is nonlinear.
+
+What's the magic? Assuming that the flow is _irrotational_.
+
+Irrotational means that the fluid does not carry vorticity, i.e., that the curl of velocity is zero:
+<img width="148" alt="Screenshot 2025-06-02 at 3 25 48 PM" src="https://github.com/user-attachments/assets/46e6b37f-b8bf-453c-9eeb-453b626eb60d" />
+
+This seems like a big restriction. But it turns out that flow fields that are irrotational almost everywhere are very common! So the study of irrotational flow has great practical value in aerodynamics!
+
+That is not the only assumption we need to make, though. We also require that:
+
+* the flow is steady, and
+* the velocity remains smaller than the speed of sound (the flow is incompressible).
+
+**Circulation**
+
+With the assumption that $\nabla\times \vec{v}=0$, we can apply Stokes' theorem1 to get that for any closed curve lying entirely in the fluid:
