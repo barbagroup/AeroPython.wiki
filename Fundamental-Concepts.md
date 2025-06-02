@@ -120,8 +120,9 @@ Potential-flow theory has been a powerful mathematical framework in aerodynamics
 
 What's the magic? Assuming that the flow is _irrotational_.
 
-Irrotational means that the fluid does not carry vorticity, i.e., that the curl of velocity is zero:
-<img width="148" alt="Screenshot 2025-06-02 at 3 25 48 PM" src="https://github.com/user-attachments/assets/46e6b37f-b8bf-453c-9eeb-453b626eb60d" />
+Irrotational means that the fluid does not carry **vorticity**, i.e., that the curl of velocity is zero:
+
+$$ \omega= \nabla\times\vec{v}=0$$
 
 This seems like a big restriction. But it turns out that flow fields that are irrotational almost everywhere are very common! So the study of irrotational flow has great practical value in aerodynamics!
 
@@ -142,6 +143,20 @@ If you remember from your undergraduate fluid mechanics course, this integral is
 
 $$\Gamma = \oint \vec{v} \cdot d\vec{l}$$
 
-Due to Stokes' theorem, if the flow is irrotational, the circulation around any closed contour is zero. Therefore, if we have two paths joining points _A_ and _B_ in the flow such that they form a closed contour, the line integral of velocity going from _A_ to _B _cancels that going from _B_ to _A_, over any path:
+Due to Stokes' theorem, if the flow is irrotational, the circulation around any closed contour is zero. Therefore, if we have two paths joining points $A$ and $B$ in the flow such that they form a closed contour, the line integral of velocity going from $A$ to $B$ cancels that going from $B$ to $A$, over any path:
 
 $$\int_A^B \vec{v}\cdot d\vec{l} + \int_B^A \vec{v}\cdot d\vec{l}=0$$
+
+![circulation_integrationcontour](https://github.com/user-attachments/assets/dd15c325-3bf2-4d2e-9fef-3ea840bc9cba)
+
+In other words, the line integral of velocity going from $A$ to $B$ always has the same value, regardless of the path. Simply expanding the argument of the integral, we get:
+
+$$\int_A^B \vec{v}\cdot d\vec{l}=\int_A^B u\, dx + v\, dy + w\, dz$$
+
+and the previous statement means that the argument $u\, dx + v\, dy + w\, dz$ is an exact differential of a potential $\phi$, where
+
+$$ u = \frac{\partial \phi}{\partial x}, \quad v = \frac{\partial \phi}{\partial y}, \quad w=\frac{\partial \phi}{\partial z}$$
+
+Or, that $\vec{v}=\nabla\phi$.
+
+The function $\phi$ is called the **velocity potential**.
