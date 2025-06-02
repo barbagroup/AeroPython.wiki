@@ -39,3 +39,24 @@ https://youtu.be/_k38xJ_e8UU
 
 **Pencast: the Navier-Stokes equations**
 https://youtu.be/aak3XNAuucU
+
+# Common Misconceptions in Aerodynamics
+
+**Lecture by Doug McLean**
+
+Lecture by Doug McLean at the University of Michigan (October 2013), discussing several examples of erroneous ways of looking at aerodynamic phenomena.
+
+Some of the topics covered include:
+
+* Basic physics
+* Newton's third law—often erroneously used to explain thrust.
+* Lift explanations—full of misconceptions in textbooks and popular literature!
+* Vorticity and the Biot-Savart law
+* Lift and momentum in 3D
+
+https://youtu.be/QKCK4lJLQHU
+
+**Biography of Doug McLean**
+
+Doug McLean is a retired Boeing Technical Fellow. At Boeing, he worked on CFD codes for transonic wing design, codes for airplane spanload optimization including the effect of structural weight, novel wingtip devices to reduce induced drag, transonic airfoil technology, swept-wing laminar flow, turbulent skin-friction reduction, and pressure-sensitive paint. He received a B.A. in physics from the University of California at Riverside in 1965 and a Ph.D. in Aerospace and Mechanical Sciences from Princeton University in 1970. He is the author of ["Understanding Aerodynamics - Arguing from the Real Physics"](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118454190)(Wiley, 2012),
+
