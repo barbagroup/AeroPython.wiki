@@ -60,3 +60,16 @@ https://youtu.be/QKCK4lJLQHU
 
 Doug McLean is a retired Boeing Technical Fellow. At Boeing, he worked on CFD codes for transonic wing design, codes for airplane spanload optimization including the effect of structural weight, novel wingtip devices to reduce induced drag, transonic airfoil technology, swept-wing laminar flow, turbulent skin-friction reduction, and pressure-sensitive paint. He received a B.A. in physics from the University of California at Riverside in 1965 and a Ph.D. in Aerospace and Mechanical Sciences from Princeton University in 1970. He is the author of ["Understanding Aerodynamics - Arguing from the Real Physics"](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118454190)(Wiley, 2012),
 
+# Airflow across a wing
+
+In this 1-min video released by the University of Cambridge in 2012, we see what happens when airflow moves around the curved surfaces of an airfoil. Pulses of smoke show that the airflow moves faster over the top of the airfoil, and reaches the trailing edge before the airflow under the bottom of the airfoil.
+
+This video was made to help debunk one of the most prevalent and long-lasting misconceptions of aerodynamics: the idea of "equal transit time."
+
+[Read more](http://www.cam.ac.uk/research/news/how-wings-really-work) on the Research News section of the University of Cambridge website.
+
+https://youtu.be/UqBmdZ-BNig
+
+## Reading
+
+— "How do wings work?" by Holger Babinsky, Physics Education, Vol. 38, 497 [doi:10.1088/0031-9120/38/6/001](http://dx.doi.org/10.1088/0031-9120/38/6/001)
