@@ -54,3 +54,10 @@ This is a fascinating account by the father of panel methods on how it was origi
 The influence of the work of Smith on the field of aerodynamics cannot be over-emphasized!
 
 ## Module 4. Vortex-source panel method for lifting bodies
+
+Sources are not enough! Remember when we learned about lift? That was in [lesson 6](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/06_Lesson06_vortexLift.ipynb) of AeroPython: we added a vortex to the center of a cylinder in uniform flow, and saw that a force perpendicular to the free stream appears—this is the force of lift.
+
+**Lift requires circulation!** For this reason, it is not possible to model a lift-generating airfoil with only sources.
+
+
+- [Vortex-source panel method](http://nbviewer.ipython.org/urls/github.com/barbagroup/AeroPython/blob/master/lessons/11_Lesson11_vortexSourcePanelMethod.ipynb)
