@@ -33,7 +33,9 @@ Students will ...
 
 ## Overview
 
-This course consists of a set of Jupyter notebooks. The first lessons will show you how we can construct models of potential flow around objects using the basic solutions of potential theory.
+This course consists of a set of Jupyter notebooks. The first three lessons will show you how we can construct models of potential flow around objects using the basic solutions of potential theory.
+
+In the second section of the course (lessons 4, 5, and 6), you'll learn about one of the most important concepts in aerodynamics: **lift**. It turns out that aerodynamic lift is intimately related to circulation, so we need to start learning about the irrotational (potential) vortex. 
 
 You should read the lessons, and at the same time you should **write your own version of the Python codes**, either in a clean Jupyter notebook or in a Python script. Experiment making changes to the parameters and observing the effect on the visualizations. 
 
