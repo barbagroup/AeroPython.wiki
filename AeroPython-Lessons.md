@@ -24,7 +24,7 @@ The IPython Notebooks for this section are:
 * [Infinite row of vortices](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/05_Lesson05_InfiniteRowOfVortices.ipynb) — an independent student work assignment
 * [Vortex lift](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/06_Lesson06_vortexLift.ipynb)
 
-## Module 3: source panel method
+## Module 3: source panel method  for non-lifting bodies
 
 In the third section of the course, you will learn to use all the knowledge you've gained until now to solve some interesting problems in aerodynamics! We will develop the **source-panel method for non-lifting bodies**, an incredibly important development in the history of computational aerodynamics. It was born in the 1960s at the Douglas Aircraft Company, and its father is [A. M. O. Smith](http://en.wikipedia.org/wiki/Apollo_M._O._Smith), Chief Aerodynamics Engineer.
 
@@ -34,3 +34,13 @@ This course section is built around the following Notebooks:
 - [Source sheet](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/08_Lesson08_sourceSheet.ipynb) — Lesson 8 of the AeroPython collection will teach you to build an infinite row of source singularities on a line. (You already created an [infinite row of vortices](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/05_Lesson05_InfiniteRowOfVortices.ipynb) in the previous section). It also introduces the concept of lambda or anonymous functions in Python. A very cool trick!
 - [Flow over a cylinder with source panels](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/09_Lesson09_flowOverCylinder.ipynb) — Up to now, we superposed potential-flow singularities, and got some simple-geometry flow situations (e.g., Rankine oval, circular cylinder with and without lift). In this lesson, we learn the basic method to get the flow over arbitrary geometries. We start with representing a solid body with straight segments (panels), that are little source sheets.
 - [Source panel method](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/10_Lesson10_sourcePanelMethod.ipynb) — In this lesson, we build a source-panel representation of a NACA 0012 airfoil at zero angle of attack, and compute the potential flow solution for the flow around this airfoil. We compare with theoretical results by the so-called Theodorsen method, to confirm that the panel method works!
+
+**Reading**
+
+[The panel method: its original development](https://www.google.com/books/edition/Applied_Computational_Aerodynamics/5Ov2tHj0wxoC?hl=en&gbpv=1&pg=PA3&printsec=frontcover)
+
+This is a fascinating account by the father of panel methods on how it was originally developed. Strongly recommended, light reading!
+
+[A.M.O Smith](http://en.wikipedia.org/wiki/Apollo_M._O._Smith) was Chief Aerodynamics Engineer at the Douglas Aircraft Corporation. He studied in the California Institute of Technology in the 1930s and worked with Professor Theodore von Kármán, the famous Hungarian-American aerospace engineer and physicist.
+
+The influence of the work of Smith on the field of aerodynamics cannot be over-emphasized!
