@@ -1,0 +1,41 @@
+(This page reproduces some content in the online course that complements the AeroPython Jupyter notebooks.)
+
+
+***
+
+# Conservation of mass
+
+To start learning aerodynamics, you need **a good foundation**: an understanding of the physics and the basic models of fluid flow. You probably have studied this in a general course in fluid mechanics. But let's review.
+
+At the heart of fluid mechanics are the principles of conservation of mass, momentum and energy.
+
+To explain conservation of mass, we use a control volume and state that, since mass cannot be created or destroyed:
+
+<img width="200" alt="Screenshot 2025-06-02 at 2 16 27 PM" src="https://github.com/user-attachments/assets/dc949480-54f1-44fd-9166-e6d06da906c8" />
+
+
+where  is the mass flow rate (in or out of the control volume).
+
+In words: the rate at which the mass within a control volume changes is equal to the net rate at which mass flows in or out of the control volume.
+
+## Derivation of the differential equation of conservation of mass
+
+Watch this video "pencast," walking you through the derivation of the differential equation of conservation of mass. (Recorded some time ago for Prof. Barba's course in computational fluid dynamics.)
+
+https://youtu.be/7UpOXp_i4cc
+
+# Conservation of momentum
+
+You remember Newton's second law for a system? The time rate of change of the linear momentum of a system is equal to the sum of external forces acting on the system. 
+
+Applying Newton's second law to a fluid, we transfer this statement from a system point of view to a control-volume point of view. All students of fluid mechanics need to master this process, by which we can derive the world-renowned Navier-Stokes equations.
+
+## Derivation of the differential equation of conservation of momentum
+
+Watch this video "pencast," walking you through the derivation of the differential equation of conservation of momentum. (Recorded some time ago for Prof. Barba's course in computational fluid dynamics.)
+
+**Pencast: derivation of the momentum equation**
+https://youtu.be/_k38xJ_e8UU
+
+**Pencast: the Navier-Stokes equations**
+https://youtu.be/aak3XNAuucU
