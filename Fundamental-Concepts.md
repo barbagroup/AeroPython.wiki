@@ -133,3 +133,15 @@ That is not the only assumption we need to make, though. We also require that:
 **Circulation**
 
 With the assumption that $\nabla\times \vec{v}=0$, we can apply Stokes' theorem1 to get that for any closed curve lying entirely in the fluid:
+
+$$\oint \vec{v} \cdot d\vec{l}=0$$
+
+where $d\vec{l}$ is a unit vector tangent to the integration curve.
+
+If you remember from your undergraduate fluid mechanics course, this integral is the definition of circulation,  $\Gamma$:
+
+$$\Gamma = \oint \vec{v} \cdot d\vec{l}$$
+
+Due to Stokes' theorem, if the flow is irrotational, the circulation around any closed contour is zero. Therefore, if we have two paths joining points _A_ and _B_ in the flow such that they form a closed contour, the line integral of velocity going from _A_ to _B _cancels that going from _B_ to _A_, over any path:
+
+$$\int_A^B \vec{v}\cdot d\vec{l} + \int_B^A \vec{v}\cdot d\vec{l}=0$$
