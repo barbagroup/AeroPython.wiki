@@ -90,7 +90,7 @@ STREAKLINE
 
 If you release some dye continuously into the fluid at a fixed point, the dye spreads into a streak. If you take a snapshot of the instantaneous configuration of the dye you will see a streakline. But if the flow is transient, another snapshot a while later will show a different configuration.
 
-![image from Wikipedia in the public domain](https://commons.wikimedia.org/wiki/File:Aeroakustik-Windkanal-Messhalle.JPG)
+![image from Wikipedia in the public domain](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Aeroakustik-Windkanal-Messhalle.JPG/330px-Aeroakustik-Windkanal-Messhalle.JPG)
 
 PATHLINE
 
@@ -98,7 +98,8 @@ If you follow a single small parcel of fluid on its actual path over time, that 
 
 A possible analogy to how you might visualize a pathline is a long-exposure photograph of cars in the night. The path left on the film by the car lights would be analogous to pathlines.
 
-![image in the public domain from pixabay.com](https://pixabay.com/photos/highway-traffic-light-motion-216090/)
+![highway-216090_640](https://github.com/user-attachments/assets/2f445e02-933b-4546-960d-6e90bbd94fe5)
+[image in the public domain from pixabay.com](https://pixabay.com/photos/highway-traffic-light-motion-216090/)
 
 STREAMLINE
 
