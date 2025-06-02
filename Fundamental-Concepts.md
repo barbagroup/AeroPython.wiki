@@ -73,3 +73,13 @@ https://youtu.be/UqBmdZ-BNig
 ## Reading
 
 — "How do wings work?" by Holger Babinsky, Physics Education, Vol. 38, 497 [doi:10.1088/0031-9120/38/6/001](http://dx.doi.org/10.1088/0031-9120/38/6/001)
+
+## Flow visualization
+
+Fluid flow can be surprisingly complex. Generations of scientists and engineers have used flow visualization to help them unravel the puzzles of fluids. We need to understand four basic concepts of visualization: path line, streak line, time line and stream line. We will use just the first 13 minutes of this classic video, part of a [series made in 1961](http://web.mit.edu/hml/ncfmf.html) by initiative of Prof. Ascher Shapiro of MIT (you can stop watching after that, for the purposes of this lesson).
+
+Watch the video, pay close attention, and attempt the quiz questions!
+
+At the end of this learning sequence, you'll find explanations of streakline, pathline and streamline.
+
+https://youtu.be/nuQyKGuXJOs
