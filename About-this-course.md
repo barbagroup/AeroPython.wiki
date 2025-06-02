@@ -31,6 +31,13 @@ Students will ...
 1. gain understanding of how mathematical analysis of ideal flows can be used for engineering design of real systems;
 1. gain experience documenting and presenting the fruits of their study.
 
+## Overview
+
+This course consists of a set of Jupyter notebooks. The first lessons will show you how we can construct models of potential flow around objects using the basic solutions of potential theory.
+
+You should read the lessons, and at the same time you should **write your own version of the Python codes**, either in a clean Jupyter notebook or in a Python script. Experiment making changes to the parameters and observing the effect on the visualizations. 
+
+And don't forget to work out the mathematics on your own handwritten notes!
 
 ***
 
