@@ -114,7 +114,7 @@ But streamlines are mathematical ideas and you can't directly observe them exper
 
 ## Velocity potential
 
-**Assumptions of potential flow**
+### Assumptions of potential flow
 
 Potential-flow theory has been a powerful mathematical framework in aerodynamics. Its power derives from the fact that it produces a **linear equation** that can be solved to get the full velocity field. This is surprising, because the equation of motion for fluid flow is nonlinear.
 
@@ -131,7 +131,7 @@ That is not the only assumption we need to make, though. We also require that:
 * the flow is steady, and
 * the velocity remains smaller than the speed of sound (the flow is incompressible).
 
-**Circulation**
+### Circulation
 
 With the assumption that $\nabla\times \vec{v}=0$, we can apply Stokes' theorem1 to get that for any closed curve lying entirely in the fluid:
 
@@ -160,3 +160,15 @@ $$ u = \frac{\partial \phi}{\partial x}, \quad v = \frac{\partial \phi}{\partial
 Or, that $\vec{v}=\nabla\phi$.
 
 The function $\phi$ is called the **velocity potential**.
+
+### Continuity
+
+The continuity equation for incompressible flow is $\nabla \cdot \vec{v}=0$. Applying the definition of velocity potential here results in this beautifully simple equation that governs potential flow:
+
+$$\nabla^2 \phi=0$$
+
+This equation is so lovely because it's linear—we can apply the superposition principle among solutions!
+
+**Note:**
+
+If you are really rusty with your vector calculus and don't remember Stokes' theorem, you might brush up with Khan Academy's lessons on ["Surface integrals and Stokes' theorem."](https://www.khanacademy.org/math/multivariable-calculus/surface-integrals)
