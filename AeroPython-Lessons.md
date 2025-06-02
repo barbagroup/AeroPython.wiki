@@ -4,6 +4,8 @@ This course consists of a set of lessons written in Jupyter notebooks. You shoul
 
 And don't forget to work out the mathematics on your own handwritten notes!
 
+## Module 1. Building blocks of potential flow
+
 The **first three lessons** will show you how we can construct models of potential flow around objects using the basic solutions of potential theory.
 
 These are:
@@ -12,6 +14,8 @@ These are:
 * [Source & sink in a freestream](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/02_Lesson02_sourceSinkFreestream.ipynb)
 * [Doublet](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/03_Lesson03_doublet.ipynb)
 
+## Module 1: Potential vortices and lift
+
 In the second section of the course (lessons 4, 5, and 6), you'll learn about one of the most important concepts in aerodynamics: **lift**. It turns out that aerodynamic lift is intimately related to circulation, so we need to start learning about the irrotational (potential) vortex. 
 
 The IPython Notebooks for this section are:
@@ -19,6 +23,8 @@ The IPython Notebooks for this section are:
 * [Vortex](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/04_Lesson04_vortex.ipynb)
 * [Infinite row of vortices](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/05_Lesson05_InfiniteRowOfVortices.ipynb) — an independent student work assignment
 * [Vortex lift](http://nbviewer.ipython.org/github/barbagroup/AeroPython/blob/master/lessons/06_Lesson06_vortexLift.ipynb)
+
+## Module 3: source panel method
 
 In the third section of the course, you will learn to use all the knowledge you've gained until now to solve some interesting problems in aerodynamics! We will develop the **source-panel method for non-lifting bodies**, an incredibly important development in the history of computational aerodynamics. It was born in the 1960s at the Douglas Aircraft Company, and its father is [A. M. O. Smith](http://en.wikipedia.org/wiki/Apollo_M._O._Smith), Chief Aerodynamics Engineer.
 
