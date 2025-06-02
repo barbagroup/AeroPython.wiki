@@ -16,8 +16,8 @@ This online space supplements the on-campus course with content, discussions and
 
 # What You'll Learn
 
-* 1. A foundation in the classical theories of aerodynamics of ideal fluids, as they apply to aerospace engineering design
-* 1. Competency in solution methods and understanding of their approximation power and sources of error
+* A foundation in the classical theories of aerodynamics of ideal fluids, as they apply to aerospace engineering design
+* Competency in solution methods and understanding of their approximation power and sources of error
 
 # Instructor
 
