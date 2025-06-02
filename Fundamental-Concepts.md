@@ -182,6 +182,8 @@ https://youtu.be/loCLkcYEWD4
 Now is the time for a little light reading! We are sharing with you here one chapter of Theodore von Karman's gem of a book, ["Aerodynamics: Selected Topics in the Light of Their Historical Development."](http://books.google.com/books/about/Aerodynamics.html?id=NcGWXoDw7c8C)
 
 - "The theory of lift," Chapter 11.
-
 [The_Theory_of_Lift.pdf](https://github.com/user-attachments/files/20558320/The_Theory_of_Lift.pdf)
 
+## Magnus effect
+
+https://youtu.be/23f1jvGUWJs
