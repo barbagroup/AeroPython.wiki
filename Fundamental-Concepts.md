@@ -74,7 +74,7 @@ https://youtu.be/UqBmdZ-BNig
 
 — "How do wings work?" by Holger Babinsky, Physics Education, Vol. 38, 497 [doi:10.1088/0031-9120/38/6/001](http://dx.doi.org/10.1088/0031-9120/38/6/001)
 
-## Flow visualization
+# Flow visualization
 
 Fluid flow can be surprisingly complex. Generations of scientists and engineers have used flow visualization to help them unravel the puzzles of fluids. We need to understand four basic concepts of visualization: path line, streak line, time line and stream line. We will use just the first 13 minutes of this classic video, part of a [series made in 1961](http://web.mit.edu/hml/ncfmf.html) by initiative of Prof. Ascher Shapiro of MIT (you can stop watching after that, for the purposes of this lesson).
 
@@ -83,3 +83,28 @@ Watch the video, pay close attention, and attempt the quiz questions!
 At the end of this learning sequence, you'll find explanations of streakline, pathline and streamline.
 
 https://youtu.be/nuQyKGuXJOs
+
+## Streakline, pathline and streamline
+
+STREAKLINE
+
+If you release some dye continuously into the fluid at a fixed point, the dye spreads into a streak. If you take a snapshot of the instantaneous configuration of the dye you will see a streakline. But if the flow is transient, another snapshot a while later will show a different configuration.
+
+![image from Wikipedia in the public domain](https://commons.wikimedia.org/wiki/File:Aeroakustik-Windkanal-Messhalle.JPG)
+
+PATHLINE
+
+If you follow a single small parcel of fluid on its actual path over time, that is a pathline. Note that you can't just take a photograph to see a pathline. You would need some long-exposure of a tagged parcel of fluid.
+
+A possible analogy to how you might visualize a pathline is a long-exposure photograph of cars in the night. The path left on the film by the car lights would be analogous to pathlines.
+
+![image in the public domain from pixabay.com](https://pixabay.com/photos/highway-traffic-light-motion-216090/)
+
+STREAMLINE
+
+If you sprinkle small solid particles on the fluid surface, or have a suspension of small visible particles, then take a short-time exposure photograph of the flow, you will capture on the photo short traces of each particle's motion. Mentally, you can imagine the lines that these traces might form, and thus approximately "see" _streamlines_. 
+
+But streamlines are mathematical ideas and you can't directly observe them experimentally. The technique above gives only an approximation. **Streamlines are curves that are everywhere parallel to the fluid velocity.**
+
+![Cylinder-Re_1 54](https://github.com/user-attachments/assets/d9702705-10c9-4699-bf11-bf77c45c06fc)
+(classic image from M. van Dyke's book – the [full book on PDF](http://courses.washington.edu/me431/handouts/Album-Fluid-Motion-Van-Dyke.pdf) is available online)
