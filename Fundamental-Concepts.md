@@ -110,10 +110,6 @@ But streamlines are mathematical ideas and you can't directly observe them exper
 ![Cylinder-Re_1 54](https://github.com/user-attachments/assets/d9702705-10c9-4699-bf11-bf77c45c06fc)
 (classic image from M. van Dyke's book – the [full book on PDF](http://courses.washington.edu/me431/handouts/Album-Fluid-Motion-Van-Dyke.pdf) is available online)
 
-## Visualizing vorticity in a potential vortex
-
-https://youtu.be/loCLkcYEWD4
-
 # Potential Flow
 
 ## Velocity potential
@@ -176,3 +172,16 @@ This equation is so lovely because it's linear—we can apply the superposition 
 **Note:**
 
 If you are really rusty with your vector calculus and don't remember Stokes' theorem, you might brush up with Khan Academy's lessons on ["Surface integrals and Stokes' theorem."](https://www.khanacademy.org/math/multivariable-calculus/surface-integrals)
+
+## Visualizing vorticity in a potential vortex
+
+https://youtu.be/loCLkcYEWD4
+
+## The theory of lift
+
+Now is the time for a little light reading! We are sharing with you here one chapter of Theodore von Karman's gem of a book, ["Aerodynamics: Selected Topics in the Light of Their Historical Development."](http://books.google.com/books/about/Aerodynamics.html?id=NcGWXoDw7c8C)
+
+- "The theory of lift," Chapter 11.
+
+[The_Theory_of_Lift.pdf](https://github.com/user-attachments/files/20558320/The_Theory_of_Lift.pdf)
+
